@@ -1,0 +1,392 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+R0
+!s11f MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dF:/Digital Verification/assignments/assignment_6
+T_opt
+!s110 1759733865
+Vj1=kiJ@KOUkVDPBAA9L7z2
+Z2 04 8 4 work FIFO_TOP fast 0
+=1-64d69ab4a898-68e36868-32d-6d7c
+Z3 !s124 OEM100
+o-quiet -auto_acc_if_foreign -work work +acc
+Z4 tCvgOpt 0
+n@_opt
+Z5 OL;O;2021.1;73
+T_opt1
+!s110 1759695136
+VT?7^@5nV[P12S_0X5MdzI2
+R2
+=1-64d69ab4a898-68e2d11f-347-c0e0
+R3
+o-quiet -auto_acc_if_foreign -work work
+R4
+n@_opt1
+R5
+R1
+vFIFO
+Z6 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z7 !s110 1759733864
+!i10b 1
+!s100 VK=0lcKdiY5@ZokLia`AQ2
+I[ACQM=X67om;3eJ]aD37J3
+S1
+Z8 dF:/Digital Verification/project_1
+w1759707623
+8FIFO.sv
+FFIFO.sv
+!i122 69
+L0 8 161
+Z9 VDg1SIo80bB@j0V0VzS_@n1
+Z10 OL;L;2021.1;73
+r1
+!s85 0
+31
+Z11 !s108 1759733864.000000
+Z12 !s107 FIFO_TOP.sv|FIFO_TB.sv|FIFO_monitor.sv|FIFO_coverage.sv|FIFO_scoreboard.sv|FIFO_transaction.sv|SHARED_pkg.sv|FIFO_IF.sv|FIFO.sv|
+Z13 !s90 -reportprogress|300|-f|src_files.list|+define+SIM|-cover|bcesf|+cover|+acc|-covercells|
+!i113 0
+Z14 !s102 -cover bcesf +cover -covercells
+Z15 o-cover bcesf +cover +acc -covercells -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z16 !s92 +define+SIM -cover bcesf +cover +acc -covercells -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R4
+n@f@i@f@o
+XFIFO_COVERAGE_pkg
+R6
+Z17 DXx4 work 20 FIFO_transaction_pkg 0 22 a:;jFZK;geLTjSgEb<`bT0
+R7
+!i10b 1
+!s100 W<J>Vk=X009zE:1M5ZYjM3
+IAf<XTGL]0n`BO65NomHS81
+S1
+R8
+w1759707364
+8FIFO_coverage.sv
+FFIFO_coverage.sv
+!i122 69
+Z18 L0 1 0
+VAf<XTGL]0n`BO65NomHS81
+R10
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 0
+R14
+R15
+R16
+R4
+n@f@i@f@o_@c@o@v@e@r@a@g@e_pkg
+YFIFO_IF
+R6
+R7
+!i10b 1
+!s100 Yj1Q>CAeb3e3Q88Z^znab0
+I>91E:m5OAf5gfO=ZFI^Qk2
+S1
+R8
+w1759679466
+8FIFO_IF.sv
+FFIFO_IF.sv
+!i122 69
+R18
+R9
+R10
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 0
+R14
+R15
+R16
+R4
+n@f@i@f@o_@i@f
+vFIFO_monitor
+R6
+R6
+R17
+Z19 DXx4 work 10 SHARED_pkg 0 22 =?[nH`N9?Zl2m^RUIJ4fz2
+Z20 DXx4 work 19 FIFO_scoreboard_pkg 0 22 X61Md;^f[Wo_^e9O[^5<?2
+Z21 DXx4 work 17 FIFO_COVERAGE_pkg 0 22 Af<XTGL]0n`BO65NomHS81
+DXx4 work 20 FIFO_monitor_sv_unit 0 22 STTYeQ5:?ndAbTzb3Dkd02
+R7
+R9
+r1
+!s85 0
+!i10b 1
+!s100 ]VkEza2`8iGeYWO2hC9332
+I_3YMS7;=0ImC1IgIeEoSW3
+!s105 FIFO_monitor_sv_unit
+S1
+R8
+Z22 w1759696036
+Z23 8FIFO_monitor.sv
+Z24 FFIFO_monitor.sv
+!i122 69
+L0 5 45
+R10
+31
+R11
+R12
+R13
+!i113 0
+R14
+R15
+R16
+R4
+n@f@i@f@o_monitor
+XFIFO_monitor_sv_unit
+R6
+R6
+R17
+R19
+R20
+R21
+R7
+VSTTYeQ5:?ndAbTzb3Dkd02
+r1
+!s85 0
+!i10b 1
+!s100 9@KB_U@F?o<H2fELYU?aT0
+ISTTYeQ5:?ndAbTzb3Dkd02
+!i103 1
+S1
+R8
+R22
+R23
+R24
+!i122 69
+R18
+R10
+31
+R11
+R12
+R13
+!i113 0
+R14
+R15
+R16
+R4
+n@f@i@f@o_monitor_sv_unit
+XFIFO_scoreboard_pkg
+R6
+R17
+R19
+R7
+!i10b 1
+!s100 0LE065SRPVPY5aIleL:E_1
+IX61Md;^f[Wo_^e9O[^5<?2
+S1
+R8
+w1759733844
+8FIFO_scoreboard.sv
+FFIFO_scoreboard.sv
+!i122 69
+R18
+VX61Md;^f[Wo_^e9O[^5<?2
+R10
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 0
+R14
+R15
+R16
+R4
+n@f@i@f@o_scoreboard_pkg
+vFIFO_TB
+R6
+R6
+R17
+R19
+DXx4 work 15 FIFO_TB_sv_unit 0 22 2Kh@O6Fk;H0dWQ6d2:@F;0
+R7
+R9
+r1
+!s85 0
+!i10b 1
+!s100 ^e@:[DgWQk0j1YN46]VfA3
+Iz2Vd>KLZ5S[QFKjkFdg;c3
+!s105 FIFO_TB_sv_unit
+S1
+R8
+Z25 w1759733235
+Z26 8FIFO_TB.sv
+Z27 FFIFO_TB.sv
+!i122 69
+L0 4 37
+R10
+31
+R11
+R12
+R13
+!i113 0
+R14
+R15
+R16
+R4
+n@f@i@f@o_@t@b
+XFIFO_TB_sv_unit
+R6
+R6
+R17
+R19
+R7
+V2Kh@O6Fk;H0dWQ6d2:@F;0
+r1
+!s85 0
+!i10b 1
+!s100 ]@3ZJSG>b0JEaHNMCL1k?3
+I2Kh@O6Fk;H0dWQ6d2:@F;0
+!i103 1
+S1
+R8
+R25
+R26
+R27
+!i122 69
+R18
+R10
+31
+R11
+R12
+R13
+!i113 0
+R14
+R15
+R16
+R4
+n@f@i@f@o_@t@b_sv_unit
+vFIFO_TOP
+R6
+R7
+!i10b 1
+!s100 _B]9>]1NHKO?nKZYIWa]m0
+ILG6`WOP=RPDJ]ZG3:L5PF3
+S1
+R8
+w1759680720
+8FIFO_TOP.sv
+FFIFO_TOP.sv
+!i122 69
+L0 2 12
+R9
+R10
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 0
+R14
+R15
+R16
+R4
+n@f@i@f@o_@t@o@p
+XFIFO_transaction_pkg
+R6
+R7
+!i10b 1
+!s100 MKA;GgVCWTz;o=E^SkTbA2
+Ia:;jFZK;geLTjSgEb<`bT0
+S1
+R8
+w1759680468
+8FIFO_transaction.sv
+FFIFO_transaction.sv
+!i122 69
+R18
+Va:;jFZK;geLTjSgEb<`bT0
+R10
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 0
+R14
+R15
+R16
+R4
+n@f@i@f@o_transaction_pkg
+XSHARED_pkg
+R6
+R7
+!i10b 1
+!s100 3cE5E=ZK156Tnd:>0OQ@f0
+I=?[nH`N9?Zl2m^RUIJ4fz2
+S1
+R8
+w1759679690
+8SHARED_pkg.sv
+FSHARED_pkg.sv
+!i122 69
+R18
+V=?[nH`N9?Zl2m^RUIJ4fz2
+R10
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 0
+R14
+R15
+R16
+R4
+n@s@h@a@r@e@d_pkg

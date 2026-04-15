@@ -1,0 +1,87 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /FIFO_TOP/DUT
+=== Design Unit: work.FIFO
+=================================================================================
+
+Assertion Coverage:
+    Assertions                      12        12         0   100.00%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/FIFO_TOP/DUT/assert__rd_ptr_limit
+                     FIFO.sv(160)                       0          1
+/FIFO_TOP/DUT/assert__wr_ptr_limit
+                     FIFO.sv(153)                       0          1
+/FIFO_TOP/DUT/assert__rd_ptr_wraparound
+                     FIFO.sv(146)                       0          1
+/FIFO_TOP/DUT/assert__wr_ptr_wraparound
+                     FIFO.sv(139)                       0          1
+/FIFO_TOP/DUT/assert__Underflow
+                     FIFO.sv(116)                       0          1
+/FIFO_TOP/DUT/assert__Overflow
+                     FIFO.sv(109)                       0          1
+/FIFO_TOP/DUT/assert__Write_Acknowledge
+                     FIFO.sv(102)                       0          1
+/FIFO_TOP/DUT/assert__Reset_Behavior
+                     FIFO.sv(95)                        0          1
+/FIFO_TOP/DUT/#ublk#306607#120/immed__130
+                     FIFO.sv(130)                       0          1
+/FIFO_TOP/DUT/#ublk#306607#120/immed__127
+                     FIFO.sv(127)                       0          1
+/FIFO_TOP/DUT/#ublk#306607#120/immed__124
+                     FIFO.sv(124)                       0          1
+/FIFO_TOP/DUT/#ublk#306607#120/immed__121
+                     FIFO.sv(121)                       0          1
+
+=================================================================================
+=== Instance: /FIFO_TOP/TEST
+=== Design Unit: work.FIFO_TB
+=================================================================================
+
+Assertion Coverage:
+    Assertions                       1         1         0   100.00%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/FIFO_TOP/TEST/#ublk#182146242#19/immed__20
+                     FIFO_TB.sv(20)                     0          1
+
+
+ASSERTION RESULTS:
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/FIFO_TOP/DUT/assert__rd_ptr_limit
+                     FIFO.sv(160)                       0          1
+/FIFO_TOP/DUT/assert__wr_ptr_limit
+                     FIFO.sv(153)                       0          1
+/FIFO_TOP/DUT/assert__rd_ptr_wraparound
+                     FIFO.sv(146)                       0          1
+/FIFO_TOP/DUT/assert__wr_ptr_wraparound
+                     FIFO.sv(139)                       0          1
+/FIFO_TOP/DUT/assert__Underflow
+                     FIFO.sv(116)                       0          1
+/FIFO_TOP/DUT/assert__Overflow
+                     FIFO.sv(109)                       0          1
+/FIFO_TOP/DUT/assert__Write_Acknowledge
+                     FIFO.sv(102)                       0          1
+/FIFO_TOP/DUT/assert__Reset_Behavior
+                     FIFO.sv(95)                        0          1
+/FIFO_TOP/DUT/#ublk#306607#120/immed__130
+                     FIFO.sv(130)                       0          1
+/FIFO_TOP/DUT/#ublk#306607#120/immed__127
+                     FIFO.sv(127)                       0          1
+/FIFO_TOP/DUT/#ublk#306607#120/immed__124
+                     FIFO.sv(124)                       0          1
+/FIFO_TOP/DUT/#ublk#306607#120/immed__121
+                     FIFO.sv(121)                       0          1
+/FIFO_TOP/TEST/#ublk#182146242#19/immed__20
+                     FIFO_TB.sv(20)                     0          1
+
+Total Coverage By Instance (filtered view): 100.00%
+

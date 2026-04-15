@@ -1,0 +1,9 @@
+FIFO.sv
+FIFO_IF.sv
+SHARED_pkg.sv
+FIFO_transaction.sv
+FIFO_scoreboard.sv
+FIFO_coverage.sv
+FIFO_monitor.sv
+FIFO_TB.sv
+FIFO_TOP.sv
